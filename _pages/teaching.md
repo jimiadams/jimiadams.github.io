@@ -42,7 +42,7 @@ _____
 _____
 ### Graduate
 #### South Carolina
-  - SOCY 710, **Sociological Theory** - A substantial reworking of how I approached the structure and content of grad theory. [*Syllabus*](../files/2026F_Socy710_syllabus.pdf}: 2026F
+  - SOCY 710, **Sociological Theory** - A substantial reworking of how I approached the structure and content of grad theory. [*Syllabus*](../files/2026F_Socy710_syllabus.pdf): 2026F
   - SOCY 732, **Inferential Network Analysis** - A "second" course in SNA, focused on modeling frameworks for networks' causes and effects. [*Syllabus*](../files/2025S_Socy732_syllabus.pdf): 2025S
   - SOCY 500, **Social Network Analysis** - A "first" course in SNA, focused on the basics of relational thinking and descriptive statistics. [*Syllabus*](../files/2025F_Socy732_syllabus.pdf): 2026F 
   - SOCY 598/721, **Data Vizualization** - This graduate seminar addressed theoretical, computational, and emipirical dimensions of visualizing social science data -- ranging from exploratory data analysis and theoretical conceptualizations, to presenting empirical/modeling results, w/ some R tutorials. [*Syllabus*](../files/2025_Soc721_syllabus.pdf): 2025F
