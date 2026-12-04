@@ -8,9 +8,8 @@ For office hours, or to sign up for an appointment, please use my [Calendly](htt
 ( skip to: [undergraduate](#undergraduate) | [graduate](#graduate) | [workshops](#workshops) | [publications](#related-publications) )
 
 ### Current Courses
-(fall 2026)
-  - SOCY 710, **Sociological Theory** - I haven't gotten to teach *sociological* theory in a long time; looking forward the chance again ([syllabus](../files/2026F_Socy710_syllabus.pdf)).
-  - SOCY 732, **Social Network Analysis** - While I have done workshop versions of this regularly, I also haven't gotten to teach SNA @ my university in a decade ([syllabus](../files/2026F_Socy732_syllabus.pdf)).
+(spring 2027)
+  - SOCY 307, **Religion & Society** - Thinking through the role of one of the most important social institutions. As is my approach these days, with a substantial rethinking of the pedagogical approach. [*Syllabus*: forthcoming]()
 
 
 ### Previous Courses
@@ -43,8 +42,11 @@ _____
 _____
 ### Graduate
 #### South Carolina
+  - SOCY 710, **Sociological Theory** - A substantial reworking of how I approached the structure and content of grad theory. [*Syllabus*](../files/2026F_Socy710_syllabus.pdf}: 2026F
   - SOCY 732, **Inferential Network Analysis** - A "second" course in SNA, focused on modeling frameworks for networks' causes and effects. [*Syllabus*](../files/2025S_Socy732_syllabus.pdf): 2025S
+  - SOCY 500, **Social Network Analysis** - A "first" course in SNA, focused on the basics of relational thinking and descriptive statistics. [*Syllabus*](../files/2025F_Socy732_syllabus.pdf): 2026F 
   - SOCY 598/721, **Data Vizualization** - This graduate seminar addressed theoretical, computational, and emipirical dimensions of visualizing social science data -- ranging from exploratory data analysis and theoretical conceptualizations, to presenting empirical/modeling results, w/ some R tutorials. [*Syllabus*](../files/2025_Soc721_syllabus.pdf): 2025F
+  
   
 #### CU-Denver
   - HBSC 7011, **Theoretical Perspectives in Health & Behavioral Sciences** - This course focuses on a range of theoretical aspects from across the social sciences that are foundational to population health. [*Syllabus*](../files/2021F_HBSC7011_syllabus.pdf): 2023F, 2021F, 2019F, 2017F
