@@ -9,7 +9,7 @@ For office hours, or to sign up for an appointment, please use my [Calendly](htt
 
 ### Current Courses
 (spring 2027)
-  - SOCY 307, **Religion & Society** - Thinking through the role of one of the most important social institutions. As is my approach these days, with a substantial rethinking of the pedagogical approach. [*Syllabus*: forthcoming]()
+  - SOCY 307, **Religion & Society** - Thinking through the role of one of the most important social institutions. As is my norm these days, with a substantial rethinking of the pedagogical approach. [*Syllabus*: forthcoming]()
 
 
 ### Previous Courses
