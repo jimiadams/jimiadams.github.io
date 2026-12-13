@@ -48,7 +48,7 @@ html[data-theme="dark"] .publication-list tr { border-bottom-color: #444; }
 }
 </style>
 
-This is an incomplete sample of recent and/or key papers of mine. For a complete list, see my [CV](/cv/) or [Google Scholar page](https://scholar.google.com/citations?user=G-u6TvEAAAAJ). If you have difficulty locating a complete version of any of these, please email me for a copy. (+ notes mentored student)
+This is an incomplete sample of recent and/or key papers of mine. For a complete list, see my [CV](/cv/) or [Google Scholar page](https://scholar.google.com/citations?user=G-u6TvEAAAAJ). If you have difficulty locating *any* of my papers, please email me for a copy. (+ notes mentored student)
 
 <!-- button order: data, code, preprint, book, doi, misc -->
 
